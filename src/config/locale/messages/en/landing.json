@@ -1,0 +1,95 @@
+{
+  "header": {
+    "id": "header",
+    "brand": {
+      "title": "MelodyForge",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "MelodyForge",
+        "width": 32,
+        "height": 32
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Features",
+          "url": "/#features",
+          "icon": "Sparkles"
+        },
+        {
+          "title": "Create Music",
+          "url": "/create",
+          "icon": "Music"
+        },
+        {
+          "title": "Pricing",
+          "url": "/#pricing",
+          "icon": "CreditCard"
+        }
+      ]
+    },
+    "show_sign": true,
+    "user_nav": {
+      "items": []
+    }
+  },
+  "footer": {
+    "id": "footer",
+    "brand": {
+      "title": "MelodyForge",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "MelodyForge",
+        "width": 32,
+        "height": 32
+      },
+      "description": "AI-powered music generation platform for everyone.",
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Product",
+          "items": [
+            {"title": "Features", "url": "/#features"},
+            {"title": "Create Music", "url": "/create"},
+            {"title": "Pricing", "url": "/#pricing"}
+          ]
+        },
+        {
+          "title": "Resources",
+          "items": [
+            {"title": "Documentation", "url": "/docs"},
+            {"title": "API", "url": "/docs/api"},
+            {"title": "Blog", "url": "/blog"}
+          ]
+        },
+        {
+          "title": "Company",
+          "items": [
+            {"title": "About", "url": "/about"},
+            {"title": "Contact", "url": "/contact"}
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "Twitter",
+          "url": "https://twitter.com/melodyforge",
+          "icon": "RiTwitterXFill"
+        },
+        {
+          "title": "Discord",
+          "url": "https://discord.gg/melodyforge",
+          "icon": "RiDiscordFill"
+        }
+      ]
+    },
+    "copyright": "© 2026 MelodyForge. All rights reserved.",
+    "links": []
+  }
+}

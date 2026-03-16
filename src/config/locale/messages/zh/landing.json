@@ -1,0 +1,128 @@
+{
+  "header": {
+    "id": "header",
+    "brand": {
+      "title": "MelodyForge",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "MelodyForge",
+        "width": 32,
+        "height": 32
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "功能",
+          "url": "/#features",
+          "icon": "Sparkles"
+        },
+        {
+          "title": "创作音乐",
+          "url": "/create",
+          "icon": "Music"
+        },
+        {
+          "title": "价格",
+          "url": "/#pricing",
+          "icon": "CreditCard"
+        }
+      ]
+    },
+    "show_sign": true,
+    "user_nav": {
+      "items": []
+    }
+  },
+  "footer": {
+    "id": "footer",
+    "brand": {
+      "title": "MelodyForge",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "MelodyForge",
+        "width": 32,
+        "height": 32
+      },
+      "description": "AI 驱动的音乐生成平台，让每个人都能创作专业音乐。",
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "产品",
+          "items": [
+            {
+              "title": "功能",
+              "url": "/#features"
+            },
+            {
+              "title": "创作音乐",
+              "url": "/create"
+            },
+            {
+              "title": "价格",
+              "url": "/#pricing"
+            },
+            {
+              "title": "示例",
+              "url": "/#examples"
+            }
+          ]
+        },
+        {
+          "title": "资源",
+          "items": [
+            {
+              "title": "文档",
+              "url": "/docs"
+            },
+            {
+              "title": "API",
+              "url": "/docs/api"
+            },
+            {
+              "title": "博客",
+              "url": "/blog"
+            }
+          ]
+        },
+        {
+          "title": "公司",
+          "items": [
+            {
+              "title": "关于我们",
+              "url": "/about"
+            },
+            {
+              "title": "联系我们",
+              "url": "/contact"
+            }
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "Twitter",
+          "url": "https://twitter.com/melodyforge",
+          "icon": "RiTwitterXFill"
+        },
+        {
+          "title": "Discord",
+          "url": "https://discord.gg/melodyforge",
+          "icon": "RiDiscordFill"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/melodyforge",
+          "icon": "Github"
+        }
+      ]
+    },
+    "copyright": "© 2026 MelodyForge. 保留所有权利。",
+    "links": []
+  }
+}

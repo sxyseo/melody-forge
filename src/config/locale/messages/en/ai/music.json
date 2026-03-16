@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "title": "AI Music Generator - MelodyForge",
+    "description": "Generate professional music with AI models, supporting various styles."
+  },
+  "page": {
+    "title": "AI Music Generator",
+    "description": "Generate professional music with AI"
+  },
+  "generator": {
+    "title": "Music Generator",
+    "prompt": "Prompt",
+    "prompt_placeholder": "Describe the music style you want, e.g., a light folk song about love",
+    "generate": "Generate Music",
+    "loading": "Loading...",
+    "generating": "Generating...",
+    "sign_in_to_generate": "Sign in to generate",
+    "credits_cost": "Cost {credits} credits",
+    "credits_remaining": "{credits} credits remaining",
+    "buy_credits": "Buy Credits",
+    "generation_progress": "Generation Progress",
+    "time_cost": "Estimated 1-3 minutes...",
+    "generated_song": "Generated Song",
+    "ready_to_play": "Ready to play",
+    "audio_generating": "Audio generating...",
+    "generating_song": "Generating song...",
+    "no_song_generated": "No song generated",
+    "downloading": "Downloading...",
+    "download_success": "Download success",
+    "download_failed": "Download failed",
+    "form": {
+      "custom_mode": "Custom Mode",
+      "title": "Title",
+      "title_placeholder": "Sound of Silence",
+      "style": "Music Style",
+      "style_placeholder": "Pop, Electronic, Rhythmic",
+      "instrumental": "Instrumental",
+      "model": "AI Model",
+      "lyrics": "Lyrics",
+      "lyrics_placeholder": "Enter lyrics, two verses (8 lines) recommended"
+    }
+  }
+}

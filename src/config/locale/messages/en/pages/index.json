@@ -1,0 +1,180 @@
+{
+  "metadata": {
+    "title": "MelodyForge - AI Music Generation Platform",
+    "description": "Create professional music in minutes with AI. Integrated with Suno, Udio and more AI models.",
+    "keywords": "AI music generation, AI composer, Suno, Udio, music creation, AI music"
+  },
+  "page": {
+    "show_sections": ["hero", "features", "how-it-works", "pricing", "cta"],
+    "sections": {
+      "hero": {
+        "id": "hero",
+        "title": "Create Your Music with AI",
+        "highlight_text": "AI",
+        "description": "MelodyForge integrates multiple AI music models,<br/>enabling you to create professional music in minutes.",
+        "announcement": {
+          "badge": "NEW",
+          "title": "🎵 Now supporting Suno V5",
+          "url": "/create"
+        },
+        "tip": "🎸 10,000+ creators trust MelodyForge",
+        "buttons": [
+          {
+            "title": "Start Creating",
+            "icon": "Zap",
+            "url": "/create",
+            "target": "_self",
+            "variant": "default"
+          },
+          {
+            "title": "See Examples",
+            "icon": "Play",
+            "url": "/#features",
+            "target": "_self",
+            "variant": "outline"
+          }
+        ]
+      },
+      "features": {
+        "id": "features",
+        "title": "Powerful Features",
+        "description": "Everything you need for AI music creation.",
+        "items": [
+          {
+            "title": "Multiple AI Models",
+            "description": "Integrated with Suno V5, Udio, Stability AI and more.",
+            "icon": "Music"
+          },
+          {
+            "title": "Real-time Preview",
+            "description": "Preview music in real-time with waveform visualization.",
+            "icon": "Play"
+          },
+          {
+            "title": "One-click Download",
+            "description": "Download in MP3, WAV and other formats.",
+            "icon": "Download"
+          },
+          {
+            "title": "Project Management",
+            "description": "Save all your music projects for later editing.",
+            "icon": "Folder"
+          },
+          {
+            "title": "Style Customization",
+            "description": "Customize music style, mood, tempo and more.",
+            "icon": "Settings"
+          },
+          {
+            "title": "Commercial License",
+            "description": "Generated music can be used for commercial purposes.",
+            "icon": "Shield"
+          }
+        ]
+      },
+      "how-it-works": {
+        "block": "features-list",
+        "id": "how-it-works",
+        "title": "How It Works",
+        "label": "Process",
+        "description": "Three steps to create your music:",
+        "items": [
+          {
+            "title": "Describe Your Music",
+            "description": "Use natural language to describe the style and feeling.",
+            "icon": "Edit3"
+          },
+          {
+            "title": "AI Generates Music",
+            "description": "AI creates high-quality music in 1-3 minutes.",
+            "icon": "Cpu"
+          },
+          {
+            "title": "Download & Share",
+            "description": "Preview, download or share with friends.",
+            "icon": "Share2"
+          }
+        ]
+      },
+      "pricing": {
+        "id": "pricing",
+        "title": "Pricing",
+        "description": "Choose the plan that fits you.",
+        "groups": [
+          {
+            "name": "one-time",
+            "title": "Pay As You Go"
+          },
+          {
+            "name": "monthly",
+            "title": "Monthly",
+            "is_featured": true,
+            "label": "Save 20%"
+          }
+        ],
+        "items": [
+          {
+            "title": "Starter",
+            "description": "Experience AI music generation.",
+            "features": ["10 credits", "Suno V3.5", "MP3 download", "7 days validity"],
+            "interval": "one-time",
+            "amount": 490,
+            "currency": "USD",
+            "price": "$4.9",
+            "unit": "",
+            "is_featured": false,
+            "tip": "Perfect for trying",
+            "button": {
+              "title": "Get Started",
+              "url": "/create",
+              "icon": "Zap"
+            },
+            "product_id": "music-starter",
+            "product_name": "MelodyForge Starter",
+            "credits": 10,
+            "valid_days": 7,
+            "group": "one-time"
+          },
+          {
+            "title": "Professional",
+            "description": "For professional musicians.",
+            "label": "Popular",
+            "features": ["100 credits/month", "All AI models", "High quality audio", "Commercial license", "Project management"],
+            "interval": "month",
+            "amount": 2900,
+            "currency": "USD",
+            "price": "$29",
+            "unit": "/month",
+            "is_featured": true,
+            "tip": "Most popular",
+            "button": {
+              "title": "Subscribe",
+              "url": "/create",
+              "icon": "Zap"
+            },
+            "product_id": "music-pro",
+            "product_name": "MelodyForge Professional",
+            "credits": 100,
+            "valid_days": 30,
+            "group": "monthly",
+            "plan_name": "Professional"
+          }
+        ]
+      },
+      "cta": {
+        "id": "cta",
+        "title": "Ready to Create Your Music?",
+        "description": "Start creating professional music with AI now.",
+        "buttons": [
+          {
+            "title": "Start Free",
+            "icon": "Zap",
+            "url": "/create",
+            "target": "_self",
+            "variant": "default"
+          }
+        ]
+      }
+    }
+  }
+}

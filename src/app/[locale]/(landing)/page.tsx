@@ -1,11 +1,15 @@
-import { getTranslations, setRequestLocale } from 'next-intl/server';
-
-import { getThemePage } from '@/core/theme';
-import { DynamicPage } from '@/shared/types/blocks/landing';
+import { setRequestLocale } from 'next-intl/server';
+import { MusicGeneratorV2 } from '@/shared/blocks/generator/music-generator-v2';
+import { getMetadata } from '@/shared/lib/seo';
 
 export const revalidate = 3600;
 
-export default async function LandingPage({
+export const generateMetadata = getMetadata({
+  metadataKey: 'ai.music.metadata',
+  canonicalUrl: '/',
+});
+
+export default async function HomePage({
   params,
 }: {
   params: Promise<{ locale: string }>;
@@ -13,13 +17,5 @@ export default async function LandingPage({
   const { locale } = await params;
   setRequestLocale(locale);
 
-  const t = await getTranslations('pages.index');
-
-  // get page data
-  const page: DynamicPage = t.raw('page');
-
-  // load page component
-  const Page = await getThemePage('dynamic-page');
-
-  return <Page locale={locale} page={page} />;
+  return <MusicGeneratorV2 />;
 }

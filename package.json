@@ -2,9 +2,9 @@
   "name": "melody-forge",
   "version": "1.0.0",
   "private": true,
-  "author": "MelodyForge",
+  "author": "MelodyForge Team",
   "homepage": "https://melody-forge.vercel.app",
-  "description": "AI 驱动的音乐生成平台",
+  "description": "World's easiest AI music generator - Create unique music with simple text descriptions",
   "repository": {
     "type": "git",
     "url": "https://github.com/shipanyai/shipany-template-two"

@@ -7,16 +7,16 @@
   "description": "World's easiest AI music generator - Create unique music with simple text descriptions",
   "repository": {
     "type": "git",
-    "url": "https://github.com/shipanyai/shipany-template-two"
+    "url": "https://github.com/sxyseo/melody-forge"
   },
   "keywords": [
-    "shipany",
-    "shipany-two",
-    "shipany-template-two",
-    "ai-saas-boilerplate",
-    "ai-saas-template",
-    "ai-saas-framework",
-    "ai-saas-development"
+    "melody-forge",
+    "ai-music-generator",
+    "music-generation",
+    "ai-music",
+    "suno",
+    "udio",
+    "stability-ai"
   ],
   "scripts": {
     "dev": "next dev --turbopack",

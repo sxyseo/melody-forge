@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "title": "MelodyForge Template Two",
-    "description": "MelodyForge is a NextJS boilerplate for building AI SaaS startups. Ship Fast with a variety of templates and components.",
-    "keywords": "shipany, shipany-boilerplate, shipany-template-two-demo"
+    "title": "MelodyForge - AI Music Generator",
+    "description": "Create unique music with AI. The world's easiest music generator for everyone.",
+    "keywords": "melody-forge, ai-music-generator, music-generation, suno, udio"
   },
   "sign": {
     "sign_in_title": "Sign In",

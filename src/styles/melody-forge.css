@@ -1,0 +1,153 @@
+/* MelodyForge Brand Colors & Design System */
+
+:root {
+  /* Primary - Vibrant Purple */
+  --melody-purple: #8B5CF6;
+  --melody-purple-dark: #7C3AED;
+  --melody-purple-light: #A78BFA;
+  --melody-purple-lighter: #C4B5FD;
+  
+  /* Secondary - Electric Blue */
+  --melody-blue: #3B82F6;
+  --melody-blue-dark: #2563EB;
+  --melody-blue-light: #60A5FA;
+  
+  /* Accent - Warm Coral */
+  --melody-coral: #F97316;
+  --melody-coral-dark: #EA580C;
+  --melody-coral-light: #FB923C;
+  
+  /* Neutrals */
+  --melody-white: #FFFFFF;
+  --melody-gray-50: #F9FAFB;
+  --melody-gray-100: #F3F4F6;
+  --melody-gray-200: #E5E7EB;
+  --melody-gray-300: #D1D5DB;
+  --melody-gray-400: #9CA3AF;
+  --melody-gray-500: #6B7280;
+  --melody-gray-600: #4B5563;
+  --melody-gray-700: #374151;
+  --melody-gray-800: #1F2937;
+  --melody-gray-900: #111827;
+  
+  /* Gradients */
+  --melody-gradient-primary: linear-gradient(135deg, var(--melody-purple) 0%, var(--melody-blue) 100%);
+  --melody-gradient-accent: linear-gradient(135deg, var(--melody-coral) 0%, var(--melody-purple) 100%);
+  --melody-gradient-hero: linear-gradient(135deg, #1E1B4B 0%, #312E81 50%, #4338CA 100%);
+  
+  /* Shadows */
+  --melody-shadow-sm: 0 1px 2px 0 rgba(139, 92, 246, 0.05);
+  --melody-shadow-md: 0 4px 6px -1px rgba(139, 92, 246, 0.1);
+  --melody-shadow-lg: 0 10px 15px -3px rgba(139, 92, 246, 0.15);
+  --melody-shadow-xl: 0 20px 25px -5px rgba(139, 92, 246, 0.2);
+  
+  /* Border Radius */
+  --melody-radius-sm: 0.375rem;
+  --melody-radius-md: 0.5rem;
+  --melody-radius-lg: 0.75rem;
+  --melody-radius-xl: 1rem;
+  --melody-radius-2xl: 1.5rem;
+  --melody-radius-full: 9999px;
+  
+  /* Transitions */
+  --melody-transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --melody-transition-base: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --melody-transition-slow: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Dark mode adjustments */
+.dark {
+  --melody-gradient-hero: linear-gradient(135deg, #0F0D1A 0%, #1A1730 50%, #2D1B69 100%);
+}
+
+/* Utility Classes */
+.melody-gradient-text {
+  background: var(--melody-gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.melody-card {
+  background: var(--melody-white);
+  border-radius: var(--melody-radius-xl);
+  box-shadow: var(--melody-shadow-lg);
+  transition: all var(--melody-transition-base);
+}
+
+.dark .melody-card {
+  background: var(--melody-gray-800);
+}
+
+.melody-card:hover {
+  box-shadow: var(--melody-shadow-xl);
+  transform: translateY(-2px);
+}
+
+.melody-button-primary {
+  background: var(--melody-gradient-primary);
+  color: white;
+  border-radius: var(--melody-radius-lg);
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  transition: all var(--melody-transition-base);
+  box-shadow: var(--melody-shadow-md);
+}
+
+.melody-button-primary:hover {
+  box-shadow: var(--melody-shadow-lg);
+  transform: translateY(-1px);
+}
+
+.melody-input {
+  border: 2px solid var(--melody-gray-200);
+  border-radius: var(--melody-radius-lg);
+  padding: 0.75rem 1rem;
+  transition: all var(--melody-transition-fast);
+}
+
+.melody-input:focus {
+  border-color: var(--melody-purple);
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+  outline: none;
+}
+
+/* Music Player Styles */
+.melody-player {
+  background: var(--melody-gradient-hero);
+  border-radius: var(--melody-radius-2xl);
+  padding: 2rem;
+  color: white;
+}
+
+.melody-waveform {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: var(--melody-radius-lg);
+  overflow: hidden;
+}
+
+.melody-progress-bar {
+  background: rgba(255, 255, 255, 0.2);
+  height: 4px;
+  border-radius: var(--melody-radius-full);
+  overflow: hidden;
+}
+
+.melody-progress-bar-fill {
+  background: var(--melody-gradient-accent);
+  height: 100%;
+  transition: width var(--melody-transition-base);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .melody-card {
+    border-radius: var(--melody-radius-lg);
+    padding: 1rem;
+  }
+  
+  .melody-player {
+    border-radius: var(--melody-radius-xl);
+    padding: 1.5rem;
+  }
+}

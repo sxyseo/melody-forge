@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "title": "MelodyForge 模板二",
-    "description": "MelodyForge 是用于构建 AI SaaS 创业项目的 NextJS 脚手架。提供丰富模板和组件，助您快速上线产品。",
-    "keywords": "shipany, shipany-boilerplate, shipany-template-two-demo"
+    "title": "MelodyForge - AI音乐生成器",
+    "description": "用AI创作独特音乐，全球最简单的音乐生成器，适合所有人。",
+    "keywords": "melody-forge, ai音乐生成器, 音乐生成, suno, udio"
   },
   "sign": {
     "sign_in_title": "登录",

@@ -101,7 +101,7 @@ export async function getSettingGroups() {
     {
       name: 'appinfo',
       title: t('groups.appinfo'),
-      description: 'custom your app info',
+      description: 'Configure your app info',
       tab: 'general',
     },
     {
@@ -119,92 +119,92 @@ export async function getSettingGroups() {
     {
       name: 'email_auth',
       title: t('groups.email_auth'),
-      description: 'custom your email auth settings',
+      description: 'Configure your email auth settings',
       tab: 'auth',
     },
     {
       name: 'google_auth',
       title: t('groups.google_auth'),
-      description: 'custom your google auth settings',
+      description: 'Configure your google auth settings',
       tab: 'auth',
     },
     {
       name: 'github_auth',
       title: t('groups.github_auth'),
-      description: 'custom your github auth settings',
+      description: 'Configure your github auth settings',
       tab: 'auth',
     },
     {
       name: 'basic_payment',
       title: t('groups.basic_payment'),
-      description: 'custom your basic payment settings',
+      description: 'Configure your basic payment settings',
       tab: 'payment',
     },
     {
       name: 'stripe',
       title: t('groups.stripe'),
       description:
-        'custom your <a href="https://stripe.com" class="text-primary" target="_blank">Stripe</a> settings',
+        'Configure your <a href="https://stripe.com" class="text-primary" target="_blank">Stripe</a> settings',
       tab: 'payment',
     },
     {
       name: 'creem',
       title: t('groups.creem'),
       description:
-        'custom your <a href="https://www.creem.io" class="text-primary" target="_blank">Creem</a> settings',
+        'Configure your <a href="https://www.creem.io" class="text-primary" target="_blank">Creem</a> settings',
       tab: 'payment',
     },
     {
       name: 'paypal',
       title: t('groups.paypal'),
-      description: 'custom your paypal settings',
+      description: 'Configure your paypal settings',
       tab: 'payment',
     },
     {
       name: 'google_analytics',
       title: t('groups.google_analytics'),
       description:
-        'custom your <a href="https://analytics.google.com/" class="text-primary" target="_blank">Google Analytics</a> settings',
+        'Configure your <a href="https://analytics.google.com/" class="text-primary" target="_blank">Google Analytics</a> settings',
       tab: 'analytics',
     },
     {
       name: 'clarity',
       title: t('groups.clarity'),
       description:
-        'custom your <a href="https://clarity.microsoft.com/" class="text-primary" target="_blank">Clarity</a> settings',
+        'Configure your <a href="https://clarity.microsoft.com/" class="text-primary" target="_blank">Clarity</a> settings',
       tab: 'analytics',
     },
     {
       name: 'plausible',
       title: t('groups.plausible'),
       description:
-        'custom your <a href="https://plausible.io/" class="text-primary" target="_blank">Plausible</a> settings',
+        'Configure your <a href="https://plausible.io/" class="text-primary" target="_blank">Plausible</a> settings',
       tab: 'analytics',
     },
     {
       name: 'openpanel',
       title: t('groups.openpanel'),
       description:
-        'custom your <a href="https://openpanel.dev/" class="text-primary" target="_blank">OpenPanel</a> settings',
+        'Configure your <a href="https://openpanel.dev/" class="text-primary" target="_blank">OpenPanel</a> settings',
       tab: 'analytics',
     },
     {
       name: 'vercel_analytics',
       title: t('groups.vercel_analytics'),
       description:
-        'custom your <a href="https://vercel.com/docs/analytics/" class="text-primary" target="_blank">Vercel Analytics</a> settings',
+        'Configure your <a href="https://vercel.com/docs/analytics/" class="text-primary" target="_blank">Vercel Analytics</a> settings',
       tab: 'analytics',
     },
     {
       name: 'resend',
       title: t('groups.resend'),
-      description: 'custom your resend settings',
+      description: 'Configure your resend settings',
       tab: 'email',
     },
     {
       name: 'r2',
       title: t('groups.r2'),
-      description: 'custom your cloudflare r2 settings',
+      description: 'Configure your cloudflare r2 settings',
       tab: 'storage',
     },
     {
@@ -240,35 +240,35 @@ export async function getSettingGroups() {
     {
       name: 'adsense',
       title: t('groups.adsense'),
-      description: 'custom your adsense settings',
+      description: 'Configure your adsense settings',
       tab: 'ads',
     },
     {
       name: 'affonso',
       title: t('groups.affonso'),
       description:
-        'custom your <a href="https://affonso.io?atp=shipany" class="text-primary" target="_blank">Affonso</a> settings',
+        'Configure your <a href="https://affonso.io" class="text-primary" target="_blank">Affonso</a> settings',
       tab: 'affiliate',
     },
     {
       name: 'promotekit',
       title: t('groups.promotekit'),
       description:
-        'custom your <a href="https://www.promotekit.com?via=shipany" class="text-primary" target="_blank">PromoteKit</a> settings',
+        'Configure your <a href="https://www.promotekit.com" class="text-primary" target="_blank">PromoteKit</a> settings',
       tab: 'affiliate',
     },
     {
       name: 'crisp',
       title: t('groups.crisp'),
       description:
-        'custom your <a href="https://crisp.chat" class="text-primary" target="_blank">Crisp</a> settings',
+        'Configure your <a href="https://crisp.chat" class="text-primary" target="_blank">Crisp</a> settings',
       tab: 'customer_service',
     },
     {
       name: 'tawk',
       title: t('groups.tawk'),
       description:
-        'custom your <a href="https://www.tawk.to" class="text-primary" target="_blank">Tawk</a> settings',
+        'Configure your <a href="https://www.tawk.to" class="text-primary" target="_blank">Tawk</a> settings',
       tab: 'customer_service',
     },
   ];
@@ -280,7 +280,7 @@ export async function getSettings() {
     {
       name: 'app_name',
       title: 'App Name',
-      placeholder: 'ShipAny',
+      placeholder: 'MelodyForge',
       type: 'text',
       group: 'appinfo',
       tab: 'general',
@@ -289,7 +289,7 @@ export async function getSettings() {
       name: 'app_description',
       title: 'App Description',
       placeholder:
-        'ShipAny is a NextJS boilerplate for building AI SaaS startups. ',
+        'MelodyForge is a NextJS boilerplate for building AI SaaS startups. ',
       type: 'textarea',
       group: 'appinfo',
       tab: 'general',
@@ -664,7 +664,7 @@ export async function getSettings() {
       name: 'plausible_domain',
       title: 'Plausible Domain',
       type: 'text',
-      placeholder: 'shipany.site',
+      placeholder: 'melody-forge.vercel.app',
       group: 'plausible',
       tab: 'analytics',
     },
@@ -704,7 +704,7 @@ export async function getSettings() {
       name: 'resend_sender_email',
       title: 'Resend Sender Email',
       type: 'text',
-      placeholder: 'ShipAny Two <no-reply@mail.shipany.site>',
+      placeholder: 'MelodyForge Two <no-reply@mail.melody-forge.vercel.app>',
       group: 'resend',
       tab: 'email',
     },

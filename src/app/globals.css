@@ -1,21 +1,21 @@
-/* MelodyForge Brand Colors & Design System */
+/* MelodyForge Modern Dark Theme - Inspired by Suno & Udio */
 
 :root {
-  /* Primary - Vibrant Purple */
-  --melody-purple: #8B5CF6;
-  --melody-purple-dark: #7C3AED;
-  --melody-purple-light: #A78BFA;
-  --melody-purple-lighter: #C4B5FD;
+  /* Primary - Purple Pink Gradient */
+  --melody-purple: #A855F7;
+  --melody-purple-dark: #9333EA;
+  --melody-purple-light: #C084FC;
+  --melody-purple-lighter: #D8B4FE;
   
-  /* Secondary - Electric Blue */
-  --melody-blue: #3B82F6;
-  --melody-blue-dark: #2563EB;
-  --melody-blue-light: #60A5FA;
+  /* Secondary - Pink */
+  --melody-pink: #EC4899;
+  --melody-pink-dark: #DB2777;
+  --melody-pink-light: #F472B6;
   
-  /* Accent - Warm Coral */
-  --melody-coral: #F97316;
-  --melody-coral-dark: #EA580C;
-  --melody-coral-light: #FB923C;
+  /* Accent - Orange */
+  --melody-orange: #F97316;
+  --melody-orange-dark: #EA580C;
+  --melody-orange-light: #FB923C;
   
   /* Neutrals */
   --melody-white: #FFFFFF;
